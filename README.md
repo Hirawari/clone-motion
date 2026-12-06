@@ -25,7 +25,7 @@ Keyframe animation, effects, transitions, captions and export, all on your own c
 ## Download and install
 
 1. Open the [latest release](../../releases/latest).
-2. Download **Clone-Motion-Setup-x.x.x.zip** (installer) or **Clone-Motion-x.x.x-win64-portable.zip** (no install).
+2. Download **Clone-Motion-Setup-x.x.x.zip** (installer).
 3. Unzip it and run **Clone Motion Setup**.
 
 If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. This appears because the app isn't code-signed yet.
