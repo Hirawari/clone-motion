@@ -7,17 +7,9 @@ Animate, edit, caption and export videos on your own computer. No watermark, no 
 
 `Free` · `No watermark` · `Works offline` · `No account` · `Updates itself`
 
-<!-- Video: open this file in GitHub's editor, delete this line and drag Clone-Motion-tour-720p.mp4 here. -->
+https://github.com/user-attachments/assets/f791b7a0-a526-4258-9708-0c9d04a39a33
 
----
-
-## Make a video in 5 steps
-
-1. **Import:** drop your videos, photos and music into the Media panel.
-2. **Build your timeline:** drag clips onto the timeline. They snap together neatly.
-3. **Animate:** set keyframes and shape the motion with easing curves.
-4. **Add captions:** one click turns speech into styled, word-by-word captions.
-5. **Export:** save as MP4, GIF or transparent video, with no watermark.
+<sub>🎬 This video was made with Clone Motion. The background music and sound effects were added separately and are not included with the app. You can import your own audio files.</sub>
 
 ## Features
 
